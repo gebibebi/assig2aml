@@ -1,6 +1,5 @@
-# Task 2
-
-In this assignment, we will implement our own neural network and also learn how to use PyTorch
+neural network
+In this project, we will implement our own neural network and also learn how to use PyTorch
  — one of the best libraries for machine learning.
 
 Before starting the assignment:
